@@ -1,0 +1,5 @@
+[
+  {"id": "1", "companyName": "TechCorp Inc", "plan": "Enterprise Plan", "billingCycle": "Yearly", "paymentMethod": "Credit Card", "amount": 2499, "createdOn": "2024-01-15", "expiredOn": "2025-01-15", "status": "Paid"},
+  {"id": "2", "companyName": "StartupHub", "plan": "Professional Plan", "billingCycle": "Monthly", "paymentMethod": "PayPal", "amount": 499, "createdOn": "2024-02-20", "expiredOn": "2024-03-20", "status": "Unpaid"},
+  {"id": "3", "companyName": "CloudSoft Ltd", "plan": "Business Plan", "billingCycle": "Yearly", "paymentMethod": "Credit Card", "amount": 999, "createdOn": "2024-03-10", "expiredOn": "2025-03-10", "status": "Paid"}
+]

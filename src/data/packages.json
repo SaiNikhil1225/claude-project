@@ -1,0 +1,98 @@
+[
+  {
+    "planName": "Acuvate Professional Plan",
+    "planType": "Yearly",
+    "price": 150000,
+    "features": [
+      "Employee engagement plan"
+    ],
+    "status": "Active",
+    "totalSubscribers": 0,
+    "id": "7",
+    "createdDate": "2025-11-10"
+  },
+  {
+    "id": "1",
+    "planName": "Starter Plan",
+    "planType": "Monthly",
+    "totalSubscribers": 45,
+    "price": 49,
+    "createdDate": "2024-01-01",
+    "status": "Active",
+    "features": [
+      "5 Users",
+      "10GB Storage",
+      "Email Support"
+    ]
+  },
+  {
+    "id": "2",
+    "planName": "Professional Plan",
+    "planType": "Monthly",
+    "totalSubscribers": 78,
+    "price": 99,
+    "createdDate": "2024-01-01",
+    "status": "Active",
+    "features": [
+      "15 Users",
+      "50GB Storage",
+      "Priority Support"
+    ]
+  },
+  {
+    "id": "3",
+    "planName": "Business Plan",
+    "planType": "Yearly",
+    "totalSubscribers": 32,
+    "price": 950,
+    "createdDate": "2024-01-01",
+    "status": "Active",
+    "features": [
+      "50 Users",
+      "200GB Storage",
+      "24/7 Support"
+    ]
+  },
+  {
+    "id": "4",
+    "planName": "Enterprise Plan",
+    "planType": "Yearly",
+    "totalSubscribers": 15,
+    "price": 1500,
+    "createdDate": "2024-01-01",
+    "status": "Active",
+    "features": [
+      "Unlimited Users",
+      "1TB Storage",
+      "Dedicated Support"
+    ]
+  },
+  {
+    "id": "5",
+    "planName": "Basic Plan",
+    "planType": "Monthly",
+    "totalSubscribers": 12,
+    "price": 29,
+    "createdDate": "2023-12-15",
+    "status": "Inactive",
+    "features": [
+      "3 Users",
+      "5GB Storage",
+      "Email Support"
+    ]
+  },
+  {
+    "id": "6",
+    "planName": "Premium Plan",
+    "planType": "Yearly",
+    "totalSubscribers": 25,
+    "price": 1200,
+    "createdDate": "2024-02-01",
+    "status": "Active",
+    "features": [
+      "30 Users",
+      "100GB Storage",
+      "Priority Support"
+    ]
+  }
+]

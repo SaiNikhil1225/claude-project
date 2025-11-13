@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "invoiceId": "INV-2024-001",
+    "customerName": "Tech Solutions Inc",
+    "email": "contact@techsolutions.com",
+    "createdDate": "2024-01-15",
+    "amount": 1200,
+    "paymentMethod": "Credit Card",
+    "status": "Paid",
+    "plan": "Premium Plan"
+  },
+  {
+    "id": "2",
+    "invoiceId": "INV-2024-002",
+    "customerName": "Digital Marketing Pro",
+    "email": "info@digitalmarketing.com",
+    "createdDate": "2024-02-20",
+    "amount": 99,
+    "paymentMethod": "PayPal",
+    "status": "Paid",
+    "plan": "Professional Plan"
+  },
+  {
+    "id": "3",
+    "invoiceId": "INV-2024-003",
+    "customerName": "Cloud Services Ltd",
+    "email": "support@cloudservices.com",
+    "createdDate": "2024-03-10",
+    "amount": 800,
+    "paymentMethod": "Bank Transfer",
+    "status": "Unpaid",
+    "plan": "Acuvate Professional Plan"
+  },
+  {
+    "id": "4",
+    "invoiceId": "INV-2024-004",
+    "customerName": "E-Commerce Hub",
+    "email": "hello@ecommercehub.com",
+    "createdDate": "2024-04-05",
+    "amount": 49,
+    "paymentMethod": "Stripe",
+    "status": "Paid",
+    "plan": "Starter Plan"
+  },
+  {
+    "id": "5",
+    "invoiceId": "INV-2024-005",
+    "customerName": "Finance Plus",
+    "email": "contact@financeplus.com",
+    "createdDate": "2024-05-12",
+    "amount": 1500,
+    "paymentMethod": "Credit Card",
+    "status": "Paid",
+    "plan": "Enterprise Plan"
+  },
+  {
+    "id": "6",
+    "invoiceId": "INV-2024-006",
+    "customerName": "Healthcare Systems",
+    "email": "info@healthcaresys.com",
+    "createdDate": "2024-06-18",
+    "amount": 89,
+    "paymentMethod": "PayPal",
+    "status": "Unpaid",
+    "plan": "Starter Plan"
+  },
+  {
+    "id": "7",
+    "invoiceId": "INV-2024-007",
+    "customerName": "Education Platform",
+    "email": "support@eduplatform.com",
+    "createdDate": "2024-07-22",
+    "amount": 950,
+    "paymentMethod": "Stripe",
+    "status": "Paid",
+    "plan": "Business Plan"
+  },
+  {
+    "id": "8",
+    "invoiceId": "INV-2024-008",
+    "customerName": "Retail Management",
+    "email": "contact@retailmgmt.com",
+    "createdDate": "2024-08-14",
+    "amount": 39,
+    "paymentMethod": "Credit Card",
+    "status": "Paid",
+    "plan": "Professional Plan"
+  },
+  {
+    "id": "9",
+    "invoiceId": "INV-2024-009",
+    "customerName": "Logistics Pro",
+    "email": "info@logisticspro.com",
+    "createdDate": "2024-09-08",
+    "amount": 1200,
+    "paymentMethod": "Bank Transfer",
+    "status": "Unpaid",
+    "plan": "Premium Plan"
+  },
+  {
+    "id": "10",
+    "invoiceId": "INV-2024-010",
+    "customerName": "Travel Booking Co",
+    "email": "hello@travelbooking.com",
+    "createdDate": "2024-10-03",
+    "amount": 49,
+    "paymentMethod": "Stripe",
+    "status": "Paid",
+    "plan": "Starter Plan"
+  }
+]

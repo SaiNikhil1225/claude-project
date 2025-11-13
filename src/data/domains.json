@@ -1,0 +1,84 @@
+[
+  {
+    "companyName": "Google Management ",
+    "companyLogo": "https://ui-avatars.com/api/?name=Google%20Management%20&background=6366f1&color=fff",
+    "domainUrl": "google.com",
+    "plan": "Professional Plan",
+    "status": "Pending",
+    "id": "10",
+    "createdDate": "2025-11-11"
+  },
+  {
+    "companyName": "Acuvate Management ",
+    "companyLogo": "https://ui-avatars.com/api/?name=Acuvate%20Management%20&background=6366f1&color=fff",
+    "domainUrl": "acuvate.com",
+    "plan": "Business Plan",
+    "status": "Approved",
+    "id": "9",
+    "createdDate": "2025-11-10"
+  },
+  {
+    "id": "1",
+    "companyName": "Tech Solutions Inc",
+    "domainUrl": "techsolutions.app.com",
+    "plan": "Enterprise Plan",
+    "createdDate": "2024-01-15",
+    "status": "Approved"
+  },
+  {
+    "id": "2",
+    "companyName": "Digital Marketing Pro",
+    "domainUrl": "digitalmarketing.app.com",
+    "plan": "Professional Plan",
+    "createdDate": "2024-02-20",
+    "status": "Approved"
+  },
+  {
+    "id": "3",
+    "companyName": "Cloud Services Ltd",
+    "domainUrl": "cloudservices.app.com",
+    "plan": "Business Plan",
+    "createdDate": "2024-03-10",
+    "status": "Pending"
+  },
+  {
+    "id": "4",
+    "companyName": "E-Commerce Hub",
+    "domainUrl": "ecommercehub.app.com",
+    "plan": "Starter Plan",
+    "createdDate": "2024-04-05",
+    "status": "Approved"
+  },
+  {
+    "id": "5",
+    "companyName": "Finance Plus",
+    "domainUrl": "financeplus.app.com",
+    "plan": "Enterprise Plan",
+    "createdDate": "2024-05-12",
+    "status": "Approved"
+  },
+  {
+    "id": "6",
+    "companyName": "Healthcare Systems",
+    "domainUrl": "healthcaresys.app.com",
+    "plan": "Professional Plan",
+    "createdDate": "2024-06-18",
+    "status": "Rejected"
+  },
+  {
+    "id": "7",
+    "companyName": "Education Platform",
+    "domainUrl": "eduplatform.app.com",
+    "plan": "Business Plan",
+    "createdDate": "2024-07-22",
+    "status": "Approved"
+  },
+  {
+    "id": "8",
+    "companyName": "Retail Management",
+    "domainUrl": "retailmgmt.app.com",
+    "plan": "Starter Plan",
+    "createdDate": "2024-08-14",
+    "status": "Pending"
+  }
+]

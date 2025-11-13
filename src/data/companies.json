@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Acuvate",
+    "email": "sainikhil.bomma@acuvate.com",
+    "accountUrl": "https://acuvate.com/",
+    "plan": "Yearly",
+    "status": "Active",
+    "location": "India",
+    "id": "6",
+    "createdDate": "2025-11-07",
+    "planUpgrade": false,
+    "logo": "https://ui-avatars.com/api/?name=Acuvate&background=6366f1&color=fff"
+  },
+  {
+    "id": "1",
+    "name": "TechCorp Inc",
+    "email": "contact@techcorp.com",
+    "accountUrl": "techcorp.saas.com",
+    "plan": "Yearly",
+    "planUpgrade": false,
+    "createdDate": "2024-01-15",
+    "status": "Active",
+    "location": "San Francisco, CA"
+  },
+  {
+    "id": "2",
+    "name": "StartupHub",
+    "email": "info@startuphub.com",
+    "accountUrl": "startuphub.saas.com",
+    "plan": "Monthly",
+    "planUpgrade": true,
+    "createdDate": "2024-02-20",
+    "status": "Active",
+    "location": "New York, NY"
+  },
+  {
+    "id": "3",
+    "name": "CloudSoft Ltd",
+    "email": "support@cloudsoft.com",
+    "accountUrl": "cloudsoft.saas.com",
+    "plan": "Yearly",
+    "planUpgrade": false,
+    "createdDate": "2024-03-10",
+    "status": "Inactive",
+    "location": "London, UK"
+  },
+  {
+    "id": "4",
+    "name": "DataFlow Systems",
+    "email": "admin@dataflow.com",
+    "accountUrl": "dataflow.saas.com",
+    "plan": "Monthly",
+    "planUpgrade": false,
+    "createdDate": "2024-04-05",
+    "status": "Active",
+    "location": "Austin, TX"
+  },
+  {
+    "id": "5",
+    "name": "WebNova",
+    "email": "hello@webnova.com",
+    "accountUrl": "webnova.saas.com",
+    "plan": "Yearly",
+    "planUpgrade": true,
+    "createdDate": "2024-05-12",
+    "status": "Active",
+    "location": "Seattle, WA"
+  }
+]
